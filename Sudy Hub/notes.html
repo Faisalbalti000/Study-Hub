@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Study HUb</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="main-section">
+            <nav>
+                <h1 class="m-title">
+                    Study Hub
+                </h1>
+                <ul class="nav-items">
+                   <a href="task.html"><li>My Task</li></a>
+                   <a href="times.html"><li>Timer</li></a>
+                   <a href="notes.html"><li>My Notes</li></a>
+                   <a href="statistics.html"><li>Statistics</li></a>
+                </ul>
+            </nav>
+        </div>
+         <form id="Nform">
+                <div class="form-group">
+                     <label for="description">Title </label>
+                    <input type="text" id="N-title" placeholder="Enter the title" required/>
+                </div>
+                 <div class="form-group">
+                    <label for="description">Description </label>
+                    <input type="text" id="N-description" placeholder="Enter the description" required/>
+                </div>
+                <button type="submit">Add Note</button>
+            </form>
+            <div class="notes-container">
+                <h2>My Notes</h2>
+                <ul id="noteslist">
+
+                </ul>
+            </div>
+        </div>
+        <script src="notes.js"></script>
+</body>
+</html>

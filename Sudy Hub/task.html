@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study HUb</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="main-section">
+            <nav>
+                <h1 class="m-title">
+                    Study Hub
+                </h1>
+                <ul class="nav-items">
+                   <a href="task.html"><li>My Task</li></a>
+                   <a href="times.html"><li>Timer</li></a>
+                   <a href="notes.html"><li>My Notes</li></a>
+                   <a href="statistics.html"><li>Statistics</li></a>
+                </ul>
+            </nav>
+        </div>
+        <div class="main-content">
+        <form class="tasks" id="fcontainer">
+            <input type="text" placeholder="Enter your task" class="T-task" id="T-task" /required>
+            <button type="submit"> Add task</button>
+        </form>
+            <div class="task-container">
+                <h2>Tasks</h2>
+                <ul id="tasklist">
+
+                </ul>
+            </div>
+        </div>
+        <script src="task.js"></script>
+</body>
+</html>
